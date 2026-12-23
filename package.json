@@ -2,7 +2,13 @@
   "name": "glyphforge",
   "version": "1.0.0",
   "description": "Zero-dependency TrueType/OpenType/WOFF font inspector and glyph renderer CLI \u2014 hand-rolled sfnt, cmap, glyf and WOFF parsing with SVG output.",
-  "scripts": {},
+  "main": "src/index.js",
+  "bin": {
+    "glyphforge": "src/cli.js"
+  },
+  "scripts": {
+    "demo": "node src/cli.js demo"
+  },
   "keywords": [
     "font",
     "truetype",
