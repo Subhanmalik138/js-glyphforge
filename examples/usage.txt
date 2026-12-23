@@ -1,0 +1,31 @@
+GlyphForge — sample CLI usage
+=============================
+
+No font handy? The demo builds a synthetic font in memory:
+
+  node src/cli.js demo
+  node src/cli.js demo --out demo.svg
+
+Inspect a real font:
+
+  node src/cli.js info /usr/share/fonts/truetype/dejavu/DejaVuSans.ttf
+  node src/cli.js info font.woff --json
+  node src/cli.js tables font.ttf
+
+Look at one glyph (character, code point, or glyph ID):
+
+  node src/cli.js glyph font.ttf A
+  node src/cli.js glyph font.ttf U+00C4 --json
+  node src/cli.js glyph font.ttf gid:36
+
+Render text to SVG (advances + kern pairs applied):
+
+  node src/cli.js render font.ttf "Hello" --size 96 --out hello.svg
+
+Gate a font build in CI (exit 0 = valid, 1 = invalid):
+
+  node src/cli.js check font.ttf || echo "font failed validation"
+
+Read from stdin:
+
+  cat font.ttf | node src/cli.js info -
