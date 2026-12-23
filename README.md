@@ -3,10 +3,10 @@
 Zero-dependency TrueType/OpenType/WOFF font inspector and glyph renderer
 for Node.js >= 18, built up in stages.
 
-So far: sfnt container parsing with checksum verification, the metadata
-tables (`head`, `maxp`, `hhea`, `hmtx`, `name`, `OS/2`, `post`, `kern`),
-and `cmap` formats 0, 4, 6 and 12 with best-subtable selection, reverse
-lookup and coverage statistics.
+So far: sfnt container parsing with checksum verification, metadata tables,
+`cmap` formats 0/4/6/12, TrueType `glyf` outlines (simple and composite
+glyphs via short/long `loca`), and SVG rendering with correct quadratic
+curve handling, kerning-aware text layout and y-flip.
 
 ## License
 
