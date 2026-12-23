@@ -1,2 +1,12 @@
-# js-glyphforge
-GlyphForge — zero-dependency TrueType/OpenType/WOFF font inspector CLI: sfnt checksums, cmap formats 4/12, glyf outline extraction, composite glyphs, SVG text rendering and CI font validation
+# GlyphForge
+
+Zero-dependency TrueType/OpenType/WOFF font inspector and glyph renderer
+for Node.js >= 18, built up in stages.
+
+This stage: the sfnt container core — bounds-checked big-endian reader,
+offset table and table directory parsing, and table/whole-font checksum
+verification. Errors carry byte offsets.
+
+## License
+
+MIT — see `LICENSE`.

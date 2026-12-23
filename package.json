@@ -1,0 +1,21 @@
+{
+  "name": "glyphforge",
+  "version": "1.0.0",
+  "description": "Zero-dependency TrueType/OpenType/WOFF font inspector and glyph renderer CLI \u2014 hand-rolled sfnt, cmap, glyf and WOFF parsing with SVG output.",
+  "scripts": {},
+  "keywords": [
+    "font",
+    "truetype",
+    "opentype",
+    "woff",
+    "sfnt",
+    "cmap",
+    "glyph",
+    "svg",
+    "cli"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
